@@ -1,0 +1,307 @@
+[
+{
+"categoria": "cultura_general",
+"pregunta": "¿Qué país tiene como capital a Asunción?",
+"opciones": ["Paraguay","Bolivia","Perú","Chile"],
+"respuesta": "Paraguay"
+},
+{
+"categoria": "cultura_general",
+"pregunta": "¿Cuál es el océano más grande del planeta?",
+"opciones": ["Atlántico","Índico","Pacífico","Ártico"],
+"respuesta": "Pacífico"
+},
+{
+"categoria": "cultura_general",
+"pregunta": "¿Cuántos días tiene un año normal?",
+"opciones": ["360","365","366","364"],
+"respuesta": "365"
+},
+{
+"categoria": "cultura_general",
+"pregunta": "¿Cuál es el idioma más hablado del mundo?",
+"opciones": ["Español","Inglés","Mandarín","Portugués"],
+"respuesta": "Mandarín"
+},
+{
+"categoria": "cultura_general",
+"pregunta": "¿Qué planeta es conocido como el planeta rojo?",
+"opciones": ["Venus","Marte","Júpiter","Saturno"],
+"respuesta": "Marte"
+},
+{
+"categoria": "cultura_general",
+"pregunta": "¿Qué instrumento mide la temperatura?",
+"opciones": ["Barómetro","Termómetro","Regla","Higrómetro"],
+"respuesta": "Termómetro"
+},
+{
+"categoria": "cultura_general",
+"pregunta": "¿Cuál es el río más largo del mundo?",
+"opciones": ["Amazonas","Nilo","Paraná","Yangtsé"],
+"respuesta": "Nilo"
+},
+{
+"categoria": "cultura_general",
+"pregunta": "¿Qué gas respiramos principalmente para vivir?",
+"opciones": ["Oxígeno","Nitrógeno","Helio","Hidrógeno"],
+"respuesta": "Oxígeno"
+},
+{
+"categoria": "cultura_general",
+"pregunta": "¿Cuántos continentes existen?",
+"opciones": ["5","6","7","8"],
+"respuesta": "7"
+},
+{
+"categoria": "cultura_general",
+"pregunta": "¿Qué instrumento se usa para ver objetos lejanos en el espacio?",
+"opciones": ["Microscopio","Telescopio","Radar","Altímetro"],
+"respuesta": "Telescopio"
+},
+
+{
+"categoria": "educacion_financiera",
+"pregunta": "¿Qué significa ahorrar dinero?",
+"opciones": ["Gastar todo","Guardar dinero para el futuro","Prestar dinero","Comprar todo en oferta"],
+"respuesta": "Guardar dinero para el futuro"
+},
+{
+"categoria": "educacion_financiera",
+"pregunta": "¿Qué es un presupuesto?",
+"opciones": ["Un plan para administrar ingresos y gastos","Un préstamo","Un tipo de impuesto","Un ahorro obligatorio"],
+"respuesta": "Un plan para administrar ingresos y gastos"
+},
+{
+"categoria": "educacion_financiera",
+"pregunta": "¿Qué significa invertir dinero?",
+"opciones": ["Gastarlo rápido","Guardarlo sin usar","Usarlo para generar ganancias futuras","Regalarlo"],
+"respuesta": "Usarlo para generar ganancias futuras"
+},
+{
+"categoria": "educacion_financiera",
+"pregunta": "¿Qué es un ingreso?",
+"opciones": ["Dinero que recibes","Dinero que gastas","Dinero que pierdes","Dinero que prestas"],
+"respuesta": "Dinero que recibes"
+},
+{
+"categoria": "educacion_financiera",
+"pregunta": "¿Qué es un gasto?",
+"opciones": ["Dinero que recibes","Dinero que utilizas para pagar algo","Dinero que ahorras","Dinero que inviertes"],
+"respuesta": "Dinero que utilizas para pagar algo"
+},
+{
+"categoria": "educacion_financiera",
+"pregunta": "¿Qué es una deuda?",
+"opciones": ["Dinero que debes pagar","Dinero que recibes","Dinero que ganas","Dinero que ahorras"],
+"respuesta": "Dinero que debes pagar"
+},
+{
+"categoria": "educacion_financiera",
+"pregunta": "¿Qué institución guarda dinero y ofrece cuentas?",
+"opciones": ["Banco","Hospital","Escuela","Biblioteca"],
+"respuesta": "Banco"
+},
+{
+"categoria": "educacion_financiera",
+"pregunta": "¿Qué tarjeta permite pagar usando dinero del banco?",
+"opciones": ["Tarjeta de débito","Tarjeta de biblioteca","Tarjeta SIM","Tarjeta postal"],
+"respuesta": "Tarjeta de débito"
+},
+
+{
+"categoria": "tecnologia",
+"pregunta": "¿Qué dispositivo permite conectarse a internet en casa?",
+"opciones": ["Router","Monitor","Teclado","Mouse"],
+"respuesta": "Router"
+},
+{
+"categoria": "tecnologia",
+"pregunta": "¿Qué programa se usa para navegar por internet?",
+"opciones": ["Google Chrome","Excel","Photoshop","PowerPoint"],
+"respuesta": "Google Chrome"
+},
+{
+"categoria": "tecnologia",
+"pregunta": "¿Qué significa CPU en una computadora?",
+"opciones": ["Unidad central de procesamiento","Control de pantalla","Memoria externa","Sistema de red"],
+"respuesta": "Unidad central de procesamiento"
+},
+{
+"categoria": "tecnologia",
+"pregunta": "¿Qué dispositivo se usa para escribir en la computadora?",
+"opciones": ["Teclado","Monitor","Altavoz","Router"],
+"respuesta": "Teclado"
+},
+{
+"categoria": "tecnologia",
+"pregunta": "¿Qué dispositivo muestra imágenes en la computadora?",
+"opciones": ["Monitor","Mouse","USB","Router"],
+"respuesta": "Monitor"
+},
+{
+"categoria": "tecnologia",
+"pregunta": "¿Qué dispositivo mueve el cursor en la pantalla?",
+"opciones": ["Mouse","Teclado","Impresora","Router"],
+"respuesta": "Mouse"
+},
+{
+"categoria": "tecnologia",
+"pregunta": "¿Qué memoria almacena datos temporalmente mientras usas programas?",
+"opciones": ["RAM","Disco duro","USB","DVD"],
+"respuesta": "RAM"
+},
+{
+"categoria": "tecnologia",
+"pregunta": "¿Qué empresa desarrolla el sistema operativo Windows?",
+"opciones": ["Microsoft","Apple","Google","Samsung"],
+"respuesta": "Microsoft"
+},
+
+{
+"categoria": "contabilidad",
+"pregunta": "¿Qué documento registra una venta?",
+"opciones": ["Factura","Receta","Contrato","Nota médica"],
+"respuesta": "Factura"
+},
+{
+"categoria": "contabilidad",
+"pregunta": "¿Qué representa un ingreso en contabilidad?",
+"opciones": ["Dinero que entra al negocio","Dinero que sale","Un préstamo","Una deuda"],
+"respuesta": "Dinero que entra al negocio"
+},
+{
+"categoria": "contabilidad",
+"pregunta": "¿Qué representa un gasto?",
+"opciones": ["Dinero que sale del negocio","Dinero que entra","Un ahorro","Una inversión"],
+"respuesta": "Dinero que sale del negocio"
+},
+{
+"categoria": "contabilidad",
+"pregunta": "¿Qué documento confirma el pago de un producto?",
+"opciones": ["Recibo","Pasaporte","Factura médica","Licencia"],
+"respuesta": "Recibo"
+},
+{
+"categoria": "contabilidad",
+"pregunta": "¿Qué es un activo?",
+"opciones": ["Bien o recurso que posee una empresa","Una deuda","Un gasto","Un impuesto"],
+"respuesta": "Bien o recurso que posee una empresa"
+},
+{
+"categoria": "contabilidad",
+"pregunta": "¿Qué es un pasivo?",
+"opciones": ["Una obligación o deuda","Un ingreso","Un activo","Un ahorro"],
+"respuesta": "Una obligación o deuda"
+},
+{
+"categoria": "contabilidad",
+"pregunta": "¿Qué profesional se encarga de registrar operaciones financieras?",
+"opciones": ["Contador","Doctor","Ingeniero","Arquitecto"],
+"respuesta": "Contador"
+},
+{
+"categoria": "contabilidad",
+"pregunta": "¿Qué documento detalla productos y precios vendidos?",
+"opciones": ["Factura","Diploma","Licencia","Pasaporte"],
+"respuesta": "Factura"
+},
+
+{
+"categoria": "deporte",
+"pregunta": "¿Cuántos jugadores tiene un equipo de fútbol en el campo?",
+"opciones": ["11","9","7","5"],
+"respuesta": "11"
+},
+{
+"categoria": "deporte",
+"pregunta": "¿Qué deporte usa una pelota naranja y un aro?",
+"opciones": ["Baloncesto","Tenis","Golf","Rugby"],
+"respuesta": "Baloncesto"
+},
+{
+"categoria": "deporte",
+"pregunta": "¿Cuánto dura un partido de fútbol profesional?",
+"opciones": ["90 minutos","60 minutos","45 minutos","120 minutos"],
+"respuesta": "90 minutos"
+},
+{
+"categoria": "deporte",
+"pregunta": "¿Qué deporte utiliza una raqueta?",
+"opciones": ["Tenis","Fútbol","Natación","Ciclismo"],
+"respuesta": "Tenis"
+},
+{
+"categoria": "deporte",
+"pregunta": "¿Qué deporte se practica en una piscina?",
+"opciones": ["Natación","Boxeo","Atletismo","Fútbol"],
+"respuesta": "Natación"
+},
+{
+"categoria": "deporte",
+"pregunta": "¿Qué deporte usa guantes y se pelea en un ring?",
+"opciones": ["Boxeo","Tenis","Golf","Baloncesto"],
+"respuesta": "Boxeo"
+},
+{
+"categoria": "deporte",
+"pregunta": "¿Qué deporte se juega con un bate y una pelota?",
+"opciones": ["Béisbol","Tenis","Fútbol","Baloncesto"],
+"respuesta": "Béisbol"
+},
+{
+"categoria": "deporte",
+"pregunta": "¿Qué deporte consiste en correr largas distancias?",
+"opciones": ["Maratón","Golf","Tenis","Natación"],
+"respuesta": "Maratón"
+},
+
+{
+"categoria": "programacion",
+"pregunta": "¿Qué lenguaje es popular para ciencia de datos?",
+"opciones": ["Python","HTML","CSS","Photoshop"],
+"respuesta": "Python"
+},
+{
+"categoria": "programacion",
+"pregunta": "¿Qué estructura repite instrucciones varias veces?",
+"opciones": ["for","if","print","input"],
+"respuesta": "for"
+},
+{
+"categoria": "programacion",
+"pregunta": "¿Qué estructura se usa para tomar decisiones?",
+"opciones": ["if","for","while","import"],
+"respuesta": "if"
+},
+{
+"categoria": "programacion",
+"pregunta": "¿Qué símbolo se usa para comentar en Python?",
+"opciones": ["#","//","--","**"],
+"respuesta": "#"
+},
+{
+"categoria": "programacion",
+"pregunta": "¿Qué función muestra texto en pantalla en Python?",
+"opciones": ["print","input","open","range"],
+"respuesta": "print"
+},
+{
+"categoria": "programacion",
+"pregunta": "¿Qué función permite recibir datos del usuario?",
+"opciones": ["input","print","open","int"],
+"respuesta": "input"
+},
+{
+"categoria": "programacion",
+"pregunta": "¿Qué estructura almacena pares clave-valor?",
+"opciones": ["Diccionario","Lista","Tupla","Cadena"],
+"respuesta": "Diccionario"
+},
+{
+"categoria": "programacion",
+"pregunta": "¿Qué palabra se usa para definir una función en Python?",
+"opciones": ["def","func","function","lambda"],
+"respuesta": "def"
+}
+]
